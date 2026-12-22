@@ -55,16 +55,16 @@ The coach and learner never communicate directly.
 ## 4. Product Architecture
 
 ```mermaid
-flowchart TD
-    A[Coach] --> B[Coaching Framework]
-    B --> C[AI Coaching Engine]
-    D[Learner] --> C
-    C --> E[Reflective Conversation]
-    E --> F[Final Reflection]
-    F --> G[Evaluation Engine]
-    G --> H[Learner Feedback]
-    G --> I[Coach Progress Dashboard]
-    B --> J[(SQLite Database)]
+graph TD
+    A["Coach"] --> B["Coaching Framework"]
+    B --> C["AI Coaching Engine"]
+    D["Learner"] --> C
+    C --> E["Reflective Conversation"]
+    E --> F["Final Reflection"]
+    F --> G["Evaluation Engine"]
+    G --> H["Learner Feedback"]
+    G --> I["Coach Progress Dashboard"]
+    B --> J[("SQLite Database")]
     E --> J
     G --> J
 ```
